@@ -1,0 +1,15 @@
+{
+  "name": "ejemplo-express",
+  "version": "2.0.0",
+  "description": "es un proyecto de ejemplo",
+  "license": "ISC",
+  "author": "yo",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
